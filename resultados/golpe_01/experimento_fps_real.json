@@ -1,0 +1,85 @@
+{
+  "240 fps": [
+    {
+      "posiciones": 10,
+      "velocidad_ms": 38.1,
+      "angulo_grados": 24.7
+    }
+  ],
+  "120 fps": [
+    {
+      "posiciones": 5,
+      "velocidad_ms": 37.8,
+      "angulo_grados": 24.7
+    },
+    {
+      "posiciones": 5,
+      "velocidad_ms": 38.3,
+      "angulo_grados": 24.6
+    }
+  ],
+  "60 fps": [
+    {
+      "posiciones": 3,
+      "velocidad_ms": 37.8,
+      "angulo_grados": 24.7
+    },
+    {
+      "posiciones": 3,
+      "velocidad_ms": 38.3,
+      "angulo_grados": 24.6
+    },
+    {
+      "posiciones": 2,
+      "velocidad_ms": 37.9,
+      "angulo_grados": 24.7
+    },
+    {
+      "posiciones": 2,
+      "velocidad_ms": 38.5,
+      "angulo_grados": 24.5
+    }
+  ],
+  "30 fps": [
+    {
+      "posiciones": 2,
+      "velocidad_ms": 37.8,
+      "angulo_grados": 24.7
+    },
+    {
+      "posiciones": 2,
+      "velocidad_ms": 38.3,
+      "angulo_grados": 24.6
+    },
+    {
+      "posiciones": 1,
+      "velocidad_ms": null,
+      "angulo_grados": null
+    },
+    {
+      "posiciones": 1,
+      "velocidad_ms": null,
+      "angulo_grados": null
+    },
+    {
+      "posiciones": 1,
+      "velocidad_ms": null,
+      "angulo_grados": null
+    },
+    {
+      "posiciones": 1,
+      "velocidad_ms": null,
+      "angulo_grados": null
+    },
+    {
+      "posiciones": 1,
+      "velocidad_ms": null,
+      "angulo_grados": null
+    },
+    {
+      "posiciones": 1,
+      "velocidad_ms": null,
+      "angulo_grados": null
+    }
+  ]
+}

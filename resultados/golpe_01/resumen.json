@@ -1,0 +1,91 @@
+{
+  "video": "IMG_5192.mov",
+  "fps_captura": 240.0,
+  "fotogramas": 656,
+  "duracion_real_s": 2.733,
+  "bola_reposo_px": [
+    744.5,
+    936.6
+  ],
+  "diametro_bola_px": 35.7,
+  "escala_mm_por_px": 1.196,
+  "fotograma_impacto": 519,
+  "bola": {
+    "velocidad_ms": 38.05891366360992,
+    "velocidad_kmh": 137.01208918899573,
+    "angulo_salida_grados": 24.662727805002156,
+    "sentido": "hacia la derecha de la imagen",
+    "fotogramas_usados": 10
+  },
+  "trayectoria_bola_px": [
+    [
+      519,
+      812.5,
+      904.5
+    ],
+    [
+      520,
+      925.8,
+      850.9
+    ],
+    [
+      521,
+      1040.0,
+      797.5
+    ],
+    [
+      522,
+      1156.5,
+      742.5
+    ],
+    [
+      523,
+      1276.1,
+      688.1
+    ],
+    [
+      524,
+      1398.0,
+      632.3
+    ],
+    [
+      525,
+      1520.0,
+      577.1
+    ],
+    [
+      526,
+      1644.5,
+      520.5
+    ],
+    [
+      527,
+      1768.5,
+      464.5
+    ],
+    [
+      528,
+      1895.5,
+      406.0
+    ]
+  ],
+  "pose_detectada_pct": 95.9,
+  "pose_fiable_pct": 65.7,
+  "momentos": {
+    "inicio_subida": 254,
+    "impacto": 519,
+    "arriba": null,
+    "pose_perdida": [
+      319,
+      518
+    ]
+  },
+  "swing": {
+    "inicio_a_impacto_s": 1.104,
+    "aviso": "Pose no fiable entre los fotogramas 319 y 518 (0.27-1.10 s desde el inicio): las manos salen del encuadre por arriba. Sin 'arriba' no hay tempo."
+  },
+  "notas": [
+    "Velocidad y ángulo medidos en el plano de la imagen (vista de cara): no incluyen la dirección izquierda/derecha.",
+    "Si la bola se abre o se cierra respecto a la línea paralela a la cámara, la velocidad sale algo menor y el ángulo algo mayor."
+  ]
+}
