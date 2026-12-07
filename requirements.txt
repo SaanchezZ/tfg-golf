@@ -1,0 +1,8 @@
+# Python 3.12
+opencv-python>=4.9
+mediapipe==0.10.14
+numpy<2
+pandas
+matplotlib
+jupyterlab
+ultralytics

@@ -1,0 +1,25 @@
+# Entornos y cachés
+.venv*/
+venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# Vídeos: los del autor no se suben y los de GolfDB, por licencia, tampoco
+videos/*
+!videos/LEEME.md
+*.mp4
+*.mov
+*.MOV
+
+# Pesos de los modelos (se descargan solos)
+modelos/
+*.pt
+*.task
+
+# Salidas que se regeneran al ejecutar (los JSON de resumen sí se suben)
+resultados/pose/
+resultados/bola/
+resultados/bola_yolo/
