@@ -1,0 +1,74 @@
+{
+  "tramos": {
+    "preparacion": [
+      0,
+      86
+    ],
+    "subida": [
+      86,
+      118
+    ],
+    "bajada": [
+      118,
+      142
+    ],
+    "terminacion": [
+      142,
+      180
+    ]
+  },
+  "MediaPipe_vs_YOLO11n": {
+    "preparacion": {
+      "cuerpo": 2.15,
+      "munecas": 4.94
+    },
+    "subida": {
+      "cuerpo": 3.11,
+      "munecas": 4.94
+    },
+    "bajada": {
+      "cuerpo": 3.31,
+      "munecas": 5.68
+    },
+    "terminacion": {
+      "cuerpo": 3.45,
+      "munecas": 5.56
+    }
+  },
+  "MediaPipe_vs_YOLO11s": {
+    "preparacion": {
+      "cuerpo": 2.71,
+      "munecas": 3.22
+    },
+    "subida": {
+      "cuerpo": 2.85,
+      "munecas": 4.19
+    },
+    "bajada": {
+      "cuerpo": 2.84,
+      "munecas": 4.69
+    },
+    "terminacion": {
+      "cuerpo": 3.42,
+      "munecas": 6.81
+    }
+  },
+  "YOLO11n_vs_YOLO11s": {
+    "preparacion": {
+      "cuerpo": 1.86,
+      "munecas": 2.96
+    },
+    "subida": {
+      "cuerpo": 2.21,
+      "munecas": 3.96
+    },
+    "bajada": {
+      "cuerpo": 2.52,
+      "munecas": 3.19
+    },
+    "terminacion": {
+      "cuerpo": 2.11,
+      "munecas": 6.13
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ruta": "resultados/bola/sintetico_35ms_28g.mp4",
+  "fps": 240,
+  "px_por_m": 600.0,
+  "pos_bola": [
+    700.0,
+    820.0
+  ],
+  "varilla_p1": [
+    450,
+    900
+  ],
+  "varilla_p2": [
+    1170,
+    900
+  ],
+  "varilla_m": 1.2,
+  "velocidad_ms": 35.0,
+  "angulo_deg": 28.0,
+  "impacto": 120
+}

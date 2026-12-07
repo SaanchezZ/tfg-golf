@@ -1,0 +1,51 @@
+{
+  "video": "../golfdb/test_video.mp4",
+  "fps": 29.97,
+  "resumen": {
+    "MediaPipe": {
+      "fotogramas": 264,
+      "deteccion_pct": 100.0,
+      "confianza_munecas": 0.603,
+      "confianza_media": 0.842,
+      "temblor_cuerpo_pct_altura": 0.08,
+      "temblor_munecas_pct_altura": 0.46,
+      "ms_por_fotograma": 17.1,
+      "fotograma_inicio_subida": 86,
+      "fotograma_arriba": 118,
+      "fotograma_impacto": 141,
+      "fotograma_final": 179,
+      "alto_cuerpo_px": 250.7,
+      "tempo_subida_bajada": 1.39
+    },
+    "YOLO11n-pose": {
+      "fotogramas": 264,
+      "deteccion_pct": 100.0,
+      "confianza_munecas": 0.816,
+      "confianza_media": 0.915,
+      "temblor_cuerpo_pct_altura": 0.42,
+      "temblor_munecas_pct_altura": 0.94,
+      "ms_por_fotograma": 68.1,
+      "fotograma_inicio_subida": 82,
+      "fotograma_arriba": 116,
+      "fotograma_impacto": 141,
+      "fotograma_final": 182,
+      "alto_cuerpo_px": 258.1,
+      "tempo_subida_bajada": 1.36
+    },
+    "YOLO11s-pose": {
+      "fotogramas": 264,
+      "deteccion_pct": 100.0,
+      "confianza_munecas": 0.806,
+      "confianza_media": 0.911,
+      "temblor_cuerpo_pct_altura": 0.4,
+      "temblor_munecas_pct_altura": 0.88,
+      "ms_por_fotograma": 170.9,
+      "fotograma_inicio_subida": 85,
+      "fotograma_arriba": 114,
+      "fotograma_impacto": 140,
+      "fotograma_final": 181,
+      "alto_cuerpo_px": 258.6,
+      "tempo_subida_bajada": 1.12
+    }
+  }
+}

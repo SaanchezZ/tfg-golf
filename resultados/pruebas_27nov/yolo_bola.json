@@ -1,0 +1,100 @@
+{
+  "bola_golfdb_px": [
+    323,
+    437
+  ],
+  "resultados": {
+    "yolo11n@640": {
+      "sintetico_parada": {
+        "fotogramas": 10,
+        "con_bola_detectada": 10,
+        "deteccion_pct": 100.0,
+        "falsos_positivos": 1,
+        "confianza_media": 0.518
+      },
+      "sintetico_vuelo": {
+        "fotogramas": 14,
+        "con_bola_detectada": 4,
+        "deteccion_pct": 28.6,
+        "falsos_positivos": 14,
+        "confianza_media": 0.457
+      },
+      "golfdb_parada": {
+        "fotogramas": 25,
+        "con_bola_detectada": 25,
+        "deteccion_pct": 100.0,
+        "falsos_positivos": 2,
+        "confianza_media": 0.179
+      }
+    },
+    "yolo11n@1280": {
+      "sintetico_parada": {
+        "fotogramas": 10,
+        "con_bola_detectada": 10,
+        "deteccion_pct": 100.0,
+        "falsos_positivos": 0,
+        "confianza_media": 0.812
+      },
+      "sintetico_vuelo": {
+        "fotogramas": 14,
+        "con_bola_detectada": 5,
+        "deteccion_pct": 35.7,
+        "falsos_positivos": 13,
+        "confianza_media": 0.263
+      },
+      "golfdb_parada": {
+        "fotogramas": 25,
+        "con_bola_detectada": 19,
+        "deteccion_pct": 76.0,
+        "falsos_positivos": 2,
+        "confianza_media": 0.289
+      }
+    },
+    "yolo11s@640": {
+      "sintetico_parada": {
+        "fotogramas": 10,
+        "con_bola_detectada": 10,
+        "deteccion_pct": 100.0,
+        "falsos_positivos": 1,
+        "confianza_media": 0.724
+      },
+      "sintetico_vuelo": {
+        "fotogramas": 14,
+        "con_bola_detectada": 3,
+        "deteccion_pct": 21.4,
+        "falsos_positivos": 0,
+        "confianza_media": 0.204
+      },
+      "golfdb_parada": {
+        "fotogramas": 25,
+        "con_bola_detectada": 22,
+        "deteccion_pct": 88.0,
+        "falsos_positivos": 2,
+        "confianza_media": 0.307
+      }
+    },
+    "yolo11s@1280": {
+      "sintetico_parada": {
+        "fotogramas": 10,
+        "con_bola_detectada": 10,
+        "deteccion_pct": 100.0,
+        "falsos_positivos": 0,
+        "confianza_media": 0.769
+      },
+      "sintetico_vuelo": {
+        "fotogramas": 14,
+        "con_bola_detectada": 2,
+        "deteccion_pct": 14.3,
+        "falsos_positivos": 0,
+        "confianza_media": 0.377
+      },
+      "golfdb_parada": {
+        "fotogramas": 25,
+        "con_bola_detectada": 19,
+        "deteccion_pct": 76.0,
+        "falsos_positivos": 2,
+        "confianza_media": 0.155
+      }
+    }
+  }
+}

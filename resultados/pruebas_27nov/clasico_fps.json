@@ -1,0 +1,134 @@
+[
+  {
+    "velocidad_real_ms": 35.0,
+    "angulo_real_deg": 28.0,
+    "fps_equivalentes": 240,
+    "fotogramas_con_bola": 15,
+    "velocidad_ms": 34.98,
+    "angulo_deg": 27.9,
+    "error_velocidad_pct": 0.06,
+    "error_angulo_deg": 0.1,
+    "segundos": 0.68
+  },
+  {
+    "velocidad_real_ms": 35.0,
+    "angulo_real_deg": 28.0,
+    "fps_equivalentes": 120,
+    "fotogramas_con_bola": 7,
+    "velocidad_ms": 34.96,
+    "angulo_deg": 27.9,
+    "error_velocidad_pct": 0.11,
+    "error_angulo_deg": 0.1,
+    "segundos": 0.54
+  },
+  {
+    "velocidad_real_ms": 35.0,
+    "angulo_real_deg": 28.0,
+    "fps_equivalentes": 60,
+    "fotogramas_con_bola": 3,
+    "velocidad_ms": 34.92,
+    "angulo_deg": 27.8,
+    "error_velocidad_pct": 0.23,
+    "error_angulo_deg": 0.2,
+    "segundos": 0.5
+  },
+  {
+    "velocidad_real_ms": 35.0,
+    "angulo_real_deg": 28.0,
+    "fps_equivalentes": 30,
+    "fotogramas_con_bola": 0,
+    "velocidad_ms": null,
+    "angulo_deg": null,
+    "error_velocidad_pct": null,
+    "error_angulo_deg": null,
+    "segundos": 0.47
+  },
+  {
+    "velocidad_real_ms": 50.0,
+    "angulo_real_deg": 18.0,
+    "fps_equivalentes": 240,
+    "fotogramas_con_bola": 10,
+    "velocidad_ms": 49.99,
+    "angulo_deg": 18.0,
+    "error_velocidad_pct": 0.02,
+    "error_angulo_deg": 0.0,
+    "segundos": 0.63
+  },
+  {
+    "velocidad_real_ms": 50.0,
+    "angulo_real_deg": 18.0,
+    "fps_equivalentes": 120,
+    "fotogramas_con_bola": 5,
+    "velocidad_ms": 49.97,
+    "angulo_deg": 17.9,
+    "error_velocidad_pct": 0.06,
+    "error_angulo_deg": 0.1,
+    "segundos": 0.53
+  },
+  {
+    "velocidad_real_ms": 50.0,
+    "angulo_real_deg": 18.0,
+    "fps_equivalentes": 60,
+    "fotogramas_con_bola": 2,
+    "velocidad_ms": 49.95,
+    "angulo_deg": 17.8,
+    "error_velocidad_pct": 0.1,
+    "error_angulo_deg": 0.2,
+    "segundos": 0.53
+  },
+  {
+    "velocidad_real_ms": 50.0,
+    "angulo_real_deg": 18.0,
+    "fps_equivalentes": 30,
+    "fotogramas_con_bola": 0,
+    "velocidad_ms": null,
+    "angulo_deg": null,
+    "error_velocidad_pct": null,
+    "error_angulo_deg": null,
+    "segundos": 0.49
+  },
+  {
+    "velocidad_real_ms": 70.0,
+    "angulo_real_deg": 12.0,
+    "fps_equivalentes": 240,
+    "fotogramas_con_bola": 7,
+    "velocidad_ms": 69.82,
+    "angulo_deg": 12.0,
+    "error_velocidad_pct": 0.26,
+    "error_angulo_deg": 0.0,
+    "segundos": 0.56
+  },
+  {
+    "velocidad_real_ms": 70.0,
+    "angulo_real_deg": 12.0,
+    "fps_equivalentes": 120,
+    "fotogramas_con_bola": 3,
+    "velocidad_ms": 70.01,
+    "angulo_deg": 11.9,
+    "error_velocidad_pct": 0.01,
+    "error_angulo_deg": 0.1,
+    "segundos": 0.55
+  },
+  {
+    "velocidad_real_ms": 70.0,
+    "angulo_real_deg": 12.0,
+    "fps_equivalentes": 60,
+    "fotogramas_con_bola": 0,
+    "velocidad_ms": null,
+    "angulo_deg": null,
+    "error_velocidad_pct": null,
+    "error_angulo_deg": null,
+    "segundos": 0.55
+  },
+  {
+    "velocidad_real_ms": 70.0,
+    "angulo_real_deg": 12.0,
+    "fps_equivalentes": 30,
+    "fotogramas_con_bola": 0,
+    "velocidad_ms": null,
+    "angulo_deg": null,
+    "error_velocidad_pct": null,
+    "error_angulo_deg": null,
+    "segundos": 0.46
+  }
+]
